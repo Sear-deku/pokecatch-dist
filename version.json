@@ -1,0 +1,12 @@
+{
+  "version": "1.1.2",
+  "dataVersion": "2026-12-24-v2.7.1",
+  "releasedAt": "2026-12-24T10:01:41.374Z",
+  "notes": "私仓源码隔离与公开分发一键安装/更新，全链路安全与稳定性加固",
+  "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
+  "latestVersion": "2.7.1",
+  "zipFile": "pokecatch-extension-v2.7.1.zip",
+  "zipPath": "dist/pokecatch-extension.zip",
+  "zipSha256": "0909a45275f722fddda966bb3ab7a5d6437aeabddd0d19b00251194c5fdb2830",
+  "distRepo": "Sear-deku/pokecatch-dist"
+}
