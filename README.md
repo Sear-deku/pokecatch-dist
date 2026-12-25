@@ -1,6 +1,6 @@
 # Poke'Catch 实时攻略与模拟助手 — 官方发布页 (v2.8.2)
 
-> **宝组急冻鸟的献礼**｜专为 [pokecatch-online.app](https://pokecatch-online.app) 打造的纯本地实时攻略与配队助手。不改游戏数值、不上传任何存档。详见 [隐私政策](PRIVACY.md)。
+> **宝组急冻鸟的献礼**｜专为 [pokecatch-online.app](https://pokecatch-online.app) 打造的纯本地实时攻略与配队助手。不改游戏数值、不上传任何存档。详见 [主页](https://sear-deku.github.io/pokecatch-dist/) · [隐私政策](https://sear-deku.github.io/pokecatch-dist/privacy.html)。
 >
 > 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v2.8.2**（修复圣诞皮卡丘 #90125 等新活动宝可梦导致存档拒收的故障，同步最新图鉴并永久前向兼容）。
 

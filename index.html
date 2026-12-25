@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Poke'Catch 实时攻略与模拟助手</title>
+  <meta name="description" content="专为 pokecatch-online.app 打造的纯本地实时攻略与配队模拟助手，零数据上传。">
+  <style>:root{--bg:#f6f7f9;--card:#ffffff;--text:#111827;--muted:#4b5563;--border:#e5e7eb;--accent:#1d4ed8;--accent-hover:#1e40af;--code-bg:#f3f4f6;--badge-bg:#eef2ff;--badge-fg:#1e3a8a}
+@media (prefers-color-scheme:dark){:root{--bg:#0f172a;--card:#1e293b;--text:#f3f4f6;--muted:#cbd5e1;--border:#334155;--accent:#60a5fa;--accent-hover:#93c5fd;--code-bg:#0b1220;--badge-bg:#172554;--badge-fg:#bfdbfe}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+main{max-width:820px;margin:0 auto;padding:32px 20px 56px}
+.header{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.logo{width:44px;height:44px;flex:0 0 44px;display:block}
+h1{margin:0;font-size:24px;line-height:1.25}
+.subtitle{margin:4px 0 0;color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px 24px;margin:16px 0}
+h2{margin:0 0 12px;font-size:18px;line-height:1.35}
+p{margin:0 0 12px}
+p:last-child,ul:last-child,ol:last-child{margin-bottom:0}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:6px 0}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-hover);text-decoration:underline}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;font-size:14px;font-weight:600;border:1px solid var(--border);color:var(--text);background:var(--card)}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.btn.primary{background:#1d4ed8;border-color:#1d4ed8;color:#ffffff}
+.btn.primary:hover{background:#1e40af;border-color:#1e40af;color:#ffffff}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;background:var(--badge-bg);color:var(--badge-fg);margin-left:8px;vertical-align:middle}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:13px;background:var(--code-bg);padding:2px 6px;border-radius:4px}
+pre{margin:8px 0 14px;padding:12px 14px;border-radius:8px;background:var(--code-bg);border:1px solid var(--border);overflow-x:auto}
+pre code{background:none;padding:0}
+.muted{color:var(--muted);font-size:13px}
+footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--muted)}</style>
+</head>
+<body>
+  <main>
+    <header class="header">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="14" fill="#DC2F37"/><path d="M12 30a20 20 0 0 1 40 0H40a8 8 0 0 0-16 0H12z" fill="#FFFFFF"/><path d="M12 34h12a8 8 0 0 0 16 0h12a20 20 0 0 1-40 0z" fill="#FFFFFF" fill-opacity="0.5"/><circle cx="32" cy="32" r="5" fill="#FFFFFF"/></svg>
+      <div>
+        <h1>Poke'Catch 实时攻略与模拟助手 <span class="pill">v2.8.2</span></h1>
+        <p class="subtitle">宝组急冻鸟的献礼 · 100% 本地运行、零数据上传的 pokecatch-online.app 攻略仪表盘</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>核心功能 / Overview</h2>
+      <ul>
+        <li><strong>实时存档读取与总览</strong>：在本地同步当前游戏进度、天气/昼夜状态、图鉴与超级石收集进度及全毕业评分。</li>
+        <li><strong>原版数值战斗模拟</strong>：地下通道自动统筹编队与历史战报记录，覆盖方块 Boss、糖果工厂、全球 Boss、天气超级团战、精英联盟与周二传说 Mega。</li>
+        <li><strong>养成规划辅助</strong>：宝石升阶、超级石循环监控与能量方块口味喂养推演，帮助高效规划资源。</li>
+        <li><strong>纯本地零干扰</strong>：所有计算均在浏览器本地完成，绝不上传存档、不改游戏数值、不自动触发战斗。</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip" target="_blank" rel="noopener noreferrer">Microsoft Edge 扩展商店</a>
+        <a class="btn" href="https://github.com/Sear-deku/pokecatch-dist/releases/latest/download/pokecatch-extension-latest.zip">下载最新安装包 (v2.8.2)</a>
+        <a class="btn" href="./privacy.html">隐私政策 / Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>桌面端一键拉取与无损更新</h2>
+      <p class="muted">最新说明（v2.8.2）：修复圣诞皮卡丘 #90125 等新活动宝可梦导致存档拒收的故障，同步最新图鉴并永久前向兼容</p>
+      <p><strong>macOS / Linux</strong></p>
+      <pre><code>curl -fsSL https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.sh | bash</code></pre>
+      <p><strong>Windows (PowerShell)</strong></p>
+      <pre><code>irm https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.ps1 | iex</code></pre>
+      <p class="muted">安装包 SHA-256：<code>dbeeabe52f980c7f131102b2568c51e04a9c134cba03f32f40caa469f264ec5b</code> · <a href="https://github.com/Sear-deku/pokecatch-dist/releases/latest" target="_blank" rel="noopener noreferrer">查看全部历史版本</a></p>
+    </section>
+
+    <section class="card">
+      <h2>About (English)</h2>
+      <p><strong>Poke'Catch Companion &amp; Simulator</strong> is a 100% client-side browser extension and mobile helper for <a href="https://pokecatch-online.app" target="_blank" rel="noopener noreferrer">pokecatch-online.app</a>. It reads your active game tab locally to provide Pokédex tracking, Mega Stone progress, Pokéblock planning, and battle team simulations without ever uploading save data or modifying game values.</p>
+    </section>
+
+    <footer>
+      <a href="./privacy.html">隐私政策 / Privacy Policy</a>
+      <a href="https://github.com/Sear-deku/pokecatch-dist" target="_blank" rel="noopener noreferrer">公开发布仓库 (Sear-deku/pokecatch-dist)</a>
+      <a href="https://github.com/Sear-deku/pokecatch-dist/releases/latest" target="_blank" rel="noopener noreferrer">Releases</a>
+    </footer>
+  </main>
+</body>
+</html>
