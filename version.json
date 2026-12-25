@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-25-v2.8.7",
-  "releasedAt": "2026-12-25T04:33:08.634Z",
-  "notes": "状态变化兜底自动同步：纯跳转与同目标编队填入自动重同步并安全重试一次，开打类操作同步不盲试",
+  "dataVersion": "2026-12-25-v2.8.8",
+  "releasedAt": "2026-12-25T06:06:18.687Z",
+  "notes": "Boss 与活动配队推演默认重新纳入占用中宝可梦（地下通道/培育屋/交易/糖果工厂），新增含占用/仅空闲切换并严防填入占用成员",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.7",
-  "zipFile": "pokecatch-extension-v2.8.7.zip",
+  "latestVersion": "2.8.8",
+  "zipFile": "pokecatch-extension-v2.8.8.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "03ec378a0a7b9e93ff1c3bcecbebff6a584b419880a1584db21c7169dd46e83c",
+  "zipSha256": "896f0b374903ebe14a19c3ec97e739a21c4dd1f01a209e5d883506001daa6ed6",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
