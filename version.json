@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-25-v2.8.4",
-  "releasedAt": "2026-12-25T03:58:59.020Z",
-  "notes": "总览对战塔模拟冲层跳转、地下通道近100场/模拟公平评分、左上角玩家ID与侧栏顶栏精简",
+  "dataVersion": "2026-12-25-v2.8.5",
+  "releasedAt": "2026-12-25T04:13:32.807Z",
+  "notes": "修复图鉴统计未归并非Mega分形态与未知图腾导致少算的问题，与游戏原版完全对齐",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.4",
-  "zipFile": "pokecatch-extension-v2.8.4.zip",
+  "latestVersion": "2.8.5",
+  "zipFile": "pokecatch-extension-v2.8.5.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "401ff7df917c615e5613195583b8887b32b969437164432b372b523125b694d4",
+  "zipSha256": "97da50c2b76a1060558b88da4f43133f64ceb3cea4937473196bd34dcc43b7a9",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
