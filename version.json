@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-25-v2.8.3",
-  "releasedAt": "2026-12-25T03:42:22.892Z",
-  "notes": "修复方块 Boss 技能克制倍率显示 undefined，并同步当日多轮随机种子与跨区隔离过滤",
+  "dataVersion": "2026-12-25-v2.8.4",
+  "releasedAt": "2026-12-25T03:58:59.020Z",
+  "notes": "总览对战塔模拟冲层跳转、地下通道近100场/模拟公平评分、左上角玩家ID与侧栏顶栏精简",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.3",
-  "zipFile": "pokecatch-extension-v2.8.3.zip",
+  "latestVersion": "2.8.4",
+  "zipFile": "pokecatch-extension-v2.8.4.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "3a0cd30f92f08f2fb07d7bd2b96aa4cd9d531fa23f1caa70870e1437680819d5",
+  "zipSha256": "401ff7df917c615e5613195583b8887b32b969437164432b372b523125b694d4",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
