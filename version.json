@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-25-v2.8.2",
-  "releasedAt": "2026-12-25T02:35:35.659Z",
-  "notes": "修复圣诞皮卡丘 #90125 等新活动宝可梦导致存档拒收的故障，同步最新图鉴并永久前向兼容",
+  "dataVersion": "2026-12-25-v2.8.3",
+  "releasedAt": "2026-12-25T03:42:22.892Z",
+  "notes": "修复方块 Boss 技能克制倍率显示 undefined，并同步当日多轮随机种子与跨区隔离过滤",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.2",
-  "zipFile": "pokecatch-extension-v2.8.2.zip",
+  "latestVersion": "2.8.3",
+  "zipFile": "pokecatch-extension-v2.8.3.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "dbeeabe52f980c7f131102b2568c51e04a9c134cba03f32f40caa469f264ec5b",
+  "zipSha256": "3a0cd30f92f08f2fb07d7bd2b96aa4cd9d531fa23f1caa70870e1437680819d5",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
