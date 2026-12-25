@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-25-v2.8.5",
-  "releasedAt": "2026-12-25T04:13:32.807Z",
-  "notes": "修复图鉴统计未归并非Mega分形态与未知图腾导致少算的问题，与游戏原版完全对齐",
+  "dataVersion": "2026-12-25-v2.8.6",
+  "releasedAt": "2026-12-25T04:29:59.851Z",
+  "notes": "修复切回游戏触发离线收益升级时误报目标已变化/不同步，并自动关闭欢迎回来弹窗",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.5",
-  "zipFile": "pokecatch-extension-v2.8.5.zip",
+  "latestVersion": "2.8.6",
+  "zipFile": "pokecatch-extension-v2.8.6.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "97da50c2b76a1060558b88da4f43133f64ceb3cea4937473196bd34dcc43b7a9",
+  "zipSha256": "a235bbf5c9c4b9bef3bcd914bfe585c4b155cf99ed9cd40721d9f6aaf6768329",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
