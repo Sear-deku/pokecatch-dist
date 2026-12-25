@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-24-v2.8.0",
-  "releasedAt": "2026-12-24T11:06:48.680Z",
-  "notes": "原版全玩法战斗引擎、总览最高纪录与S级毕业评分、方块与糖果剩余次数角标、24h团战预告、世界交换行情与可选观星模式",
+  "dataVersion": "2026-12-25-v2.8.1",
+  "releasedAt": "2026-12-25T02:26:59.832Z",
+  "notes": "独立观星预测页、原地彩虹方块洗口味组件（去下拉防溢出）、移除顶栏演示按钮、真全图鉴721种毕业评分",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.0",
-  "zipFile": "pokecatch-extension-v2.8.0.zip",
+  "latestVersion": "2.8.1",
+  "zipFile": "pokecatch-extension-v2.8.1.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "a69c796c663476ce8f8f62cfb1bb64452eab101b9e86b79e11a0f86b05d4882f",
+  "zipSha256": "f56029ec7aad78d0226d87414758545af50ae628fb0654fd4af94a47acdba4d3",
   "distRepo": "Sear-deku/pokecatch-dist"
 }

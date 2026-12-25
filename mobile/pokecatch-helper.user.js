@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Poke'Catch 实时攻略与模拟助手
 // @namespace    https://github.com/Sear-deku/pokecatch-dist
-// @version      2.8.0
+// @version      2.8.1
 // @description  宝组急冻鸟的献礼｜Poke'Catch 手机与桌面通用页内助手（实时同步、双图鉴、超级石、地下通道、升阶与活动推荐）
 // @author       Sear-deku
 // @match        https://pokecatch-online.app/*
@@ -17,7 +17,7 @@
   (function next(){
     var s=document.createElement("script");
     if(i===h.length||!("integrity" in s)){delete window.__POKECATCH_BOOKMARKLET_LAUNCH__;alert("助手加载或校验失败，请更新启动器");return}
-    s.crossOrigin="anonymous";s.integrity="sha384-NN7ifQS7QEAAYd0IM7PKkOKfsdzhNO/c97rMubBBAbEGNqSQdIjzkXG+/mKgj0bi";s.src=h[i++]+"2.8.0/mobile/pokecatch-helper.bundle.js";
+    s.crossOrigin="anonymous";s.integrity="sha384-TI2GNhruD70nfuwCvynU1+JY0s1bCnip2LUMDvI6xH7iA/taDoAUzCsJLh+9sdRY";s.src=h[i++]+"2.8.1/mobile/pokecatch-helper.bundle.js";
     s.onerror=function(){s.remove();next()};
     window.__POKECATCH_BOOKMARKLET_LAUNCH__=false;
     (document.head||document.documentElement).appendChild(s)
