@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-25-v2.8.1",
-  "releasedAt": "2026-12-25T02:26:59.832Z",
-  "notes": "独立观星预测页、原地彩虹方块洗口味组件（去下拉防溢出）、移除顶栏演示按钮、真全图鉴721种毕业评分",
+  "dataVersion": "2026-12-25-v2.8.2",
+  "releasedAt": "2026-12-25T02:35:35.659Z",
+  "notes": "修复圣诞皮卡丘 #90125 等新活动宝可梦导致存档拒收的故障，同步最新图鉴并永久前向兼容",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.1",
-  "zipFile": "pokecatch-extension-v2.8.1.zip",
+  "latestVersion": "2.8.2",
+  "zipFile": "pokecatch-extension-v2.8.2.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "f56029ec7aad78d0226d87414758545af50ae628fb0654fd4af94a47acdba4d3",
+  "zipSha256": "dbeeabe52f980c7f131102b2568c51e04a9c134cba03f32f40caa469f264ec5b",
   "distRepo": "Sear-deku/pokecatch-dist"
 }

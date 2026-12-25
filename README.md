@@ -1,8 +1,8 @@
-# Poke'Catch 实时攻略与模拟助手 — 官方发布页 (v2.8.1)
+# Poke'Catch 实时攻略与模拟助手 — 官方发布页 (v2.8.2)
 
 > **宝组急冻鸟的献礼**｜专为 [pokecatch-online.app](https://pokecatch-online.app) 打造的纯本地实时攻略与配队助手。不改游戏数值、不上传任何存档。详见 [隐私政策](PRIVACY.md)。
 >
-> 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v2.8.1**（独立观星预测页、原地彩虹方块洗口味组件（去下拉防溢出）、移除顶栏演示按钮、真全图鉴721种毕业评分）。
+> 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v2.8.2**（修复圣诞皮卡丘 #90125 等新活动宝可梦导致存档拒收的故障，同步最新图鉴并永久前向兼容）。
 
 ---
 
@@ -29,7 +29,7 @@ irm https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.ps1 | iex
 
 ### 方式 C：手动下载压缩包
 - 直接下载最新 ZIP：[pokecatch-extension-latest.zip](https://github.com/Sear-deku/pokecatch-dist/releases/latest/download/pokecatch-extension-latest.zip)（全部版本见 [Releases](https://github.com/Sear-deku/pokecatch-dist/releases/latest)）
-- 当前版本 `v2.8.1` SHA-256：`f56029ec7aad78d0226d87414758545af50ae628fb0654fd4af94a47acdba4d3`
+- 当前版本 `v2.8.2` SHA-256：`dbeeabe52f980c7f131102b2568c51e04a9c134cba03f32f40caa469f264ec5b`
 
 ---
 
@@ -39,9 +39,9 @@ irm https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.ps1 | iex
 在手机浏览器打开 `pokecatch-online.app` 随便收藏一个书签，把书签网址整段替换为下面这行代码，玩游戏时点一下书签即可呼出助手：
 
 ```text
-javascript:(function(){if(location.origin!=="https://pokecatch-online.app")return;if(window.__POKECATCH_MOBILE_HOST__){if(true)window.__POKECATCH_MOBILE_HOST__.openDrawer();return}var h=["https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v","https://gcore.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v","https://fastly.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v"],i=0;(function next(){var s=document.createElement("script");if(i===h.length||!("integrity" in s)){delete window.__POKECATCH_BOOKMARKLET_LAUNCH__;alert("助手加载或校验失败，请更新启动器");return}s.crossOrigin="anonymous";s.integrity="sha384-TI2GNhruD70nfuwCvynU1+JY0s1bCnip2LUMDvI6xH7iA/taDoAUzCsJLh+9sdRY";s.src=h[i++]+"2.8.1/mobile/pokecatch-helper.bundle.js";s.onerror=function(){s.remove();next()};window.__POKECATCH_BOOKMARKLET_LAUNCH__=true;(document.head||document.documentElement).appendChild(s)})()})();
+javascript:(function(){if(location.origin!=="https://pokecatch-online.app")return;if(window.__POKECATCH_MOBILE_HOST__){if(true)window.__POKECATCH_MOBILE_HOST__.openDrawer();return}var h=["https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v","https://gcore.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v","https://fastly.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v"],i=0;(function next(){var s=document.createElement("script");if(i===h.length||!("integrity" in s)){delete window.__POKECATCH_BOOKMARKLET_LAUNCH__;alert("助手加载或校验失败，请更新启动器");return}s.crossOrigin="anonymous";s.integrity="sha384-CrWdq7epWWEcUp74w9zOE/KvAqrSRyCe+bxDyW4Wc3LcMnf0Ra1GxFxn88/+QmnC";s.src=h[i++]+"2.8.2/mobile/pokecatch-helper.bundle.js";s.onerror=function(){s.remove();next()};window.__POKECATCH_BOOKMARKLET_LAUNCH__=true;(document.head||document.documentElement).appendChild(s)})()})();
 ```
 
 ### 2. 油猴脚本（刷新页面自动常驻顶栏精灵球按钮）
-- 脚本直链：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v2.8.1/mobile/pokecatch-helper.user.js`
+- 脚本直链：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v2.8.2/mobile/pokecatch-helper.user.js`
 - 详细说明见 [mobile/README.md](mobile/README.md)
