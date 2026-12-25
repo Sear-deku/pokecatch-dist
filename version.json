@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-25-v2.8.6",
-  "releasedAt": "2026-12-25T04:29:59.851Z",
-  "notes": "修复切回游戏触发离线收益升级时误报目标已变化/不同步，并自动关闭欢迎回来弹窗",
+  "dataVersion": "2026-12-25-v2.8.7",
+  "releasedAt": "2026-12-25T04:33:08.634Z",
+  "notes": "状态变化兜底自动同步：纯跳转与同目标编队填入自动重同步并安全重试一次，开打类操作同步不盲试",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.6",
-  "zipFile": "pokecatch-extension-v2.8.6.zip",
+  "latestVersion": "2.8.7",
+  "zipFile": "pokecatch-extension-v2.8.7.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "a235bbf5c9c4b9bef3bcd914bfe585c4b155cf99ed9cd40721d9f6aaf6768329",
+  "zipSha256": "03ec378a0a7b9e93ff1c3bcecbebff6a584b419880a1584db21c7169dd46e83c",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
