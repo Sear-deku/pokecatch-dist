@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-26-v2.8.9",
-  "releasedAt": "2026-12-26T01:19:42.713Z",
-  "notes": "第一阶段可靠性专项修复：过滤 save.elite.tries 抖动并按玩法拆分状态签名、拆细报错文案告别目标不唯一滥用、补全真实自动重同步重试、支持压缩存档填队、修复隐藏弹窗/离场面板/联盟循环标记与未开放天气团战定位",
+  "dataVersion": "2026-12-26-v2.8.10",
+  "releasedAt": "2026-12-26T01:29:29.284Z",
+  "notes": "第二阶段活动资格与稳定性修复：区分游戏/公开日程防误填、对齐异色团战抽签揭示与传说/周二Mega可挑战阶段、防关闭标签页延迟复活连接、修复离线缓存竞态并剔除好友副本、保护地下通道未触碰槽位预测、新增多开TabLock与操作超时保护",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.8.9",
-  "zipFile": "pokecatch-extension-v2.8.9.zip",
+  "latestVersion": "2.8.10",
+  "zipFile": "pokecatch-extension-v2.8.10.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "787d8e638eb4019e0a1bb94a51d3027feadab32d71f2af3b3736eb0b460f1ee9",
+  "zipSha256": "543e1ae1a482956e26c1117f6c573fdf6201ab18ecd389a300f4e1222913ac3b",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
