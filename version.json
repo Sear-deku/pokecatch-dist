@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-26-v2.9.1",
-  "releasedAt": "2026-12-26T02:33:40.414Z",
-  "notes": "紧急修复 Issue #1：解决大存档触发游戏 localStorage 配额清理 pokecatch.dayfile / pc-wb-snap 后活动一键填入永久卡在「待游戏同步」的问题；改以当日官方日程 + 活动页实时 DOM 交叉核验为最终真源，并防止活动懒加载日程触发误报重同步",
+  "dataVersion": "2026-12-27-v2.9.2",
+  "releasedAt": "2026-12-27T11:04:12.632Z",
+  "notes": "修复地下通道三列卡片对齐与第3行裁切(#2)，修正探索中战报终点展示、夜晚沙盒仿真与v0.6.342数据及SaveWire战利品解码(#3)",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.9.1",
-  "zipFile": "pokecatch-extension-v2.9.1.zip",
+  "latestVersion": "2.9.2",
+  "zipFile": "pokecatch-extension-v2.9.2.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "1ee87568f210610e930ae124691f5c64b8b70d8e8960a76f59c17ddaf2fbeb6d",
+  "zipSha256": "9de3dc7ccbe504618163ca1fc13b610079912af99f432f7c39d9984c506be4df",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
