@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-28-v3.2.0",
-  "releasedAt": "2026-12-28T11:59:36.986Z",
-  "notes": "新增中英双语自动识别与一键切换、官方英文词库、修复Android Edge跳转兼容、统一世界首领与升阶推荐命名及侧栏精简",
+  "dataVersion": "2026-12-28-v3.2.1",
+  "releasedAt": "2026-12-28T12:59:55.004Z",
+  "notes": "商店自动更新提速与空闲无感静默升级，并发战报保护防丢数据",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.2.0",
-  "zipFile": "pokecatch-extension-v3.2.0.zip",
+  "latestVersion": "3.2.1",
+  "zipFile": "pokecatch-extension-v3.2.1.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "e3d282552aa91c2421431c452cf8c522bef84f40dc18271a9673e067b7eaea9e",
+  "zipSha256": "b381d255c9b3c41e02fabd6b0dfd9d1d7e5b0209262bbc57fdde94742736e580",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
