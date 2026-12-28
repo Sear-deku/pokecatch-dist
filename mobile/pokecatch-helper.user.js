@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Poke'Catch 实时攻略与模拟助手
 // @namespace    https://github.com/Sear-deku/pokecatch-dist
-// @version      2.9.2
+// @version      3.0.0
 // @description  宝组急冻鸟的献礼｜Poke'Catch 手机与桌面通用页内助手（实时同步、双图鉴、超级石、地下通道、升阶与活动推荐）
 // @author       Sear-deku
 // @match        https://pokecatch-online.app/*
@@ -16,10 +16,11 @@
   var h=["https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v","https://gcore.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v","https://fastly.jsdelivr.net/gh/Sear-deku/pokecatch-dist@v"],i=0;
   (function next(){
     var s=document.createElement("script");
-    if(i===h.length||!("integrity" in s)){delete window.__POKECATCH_BOOKMARKLET_LAUNCH__;alert("助手加载或校验失败，请更新启动器");return}
-    s.crossOrigin="anonymous";s.integrity="sha384-a8njvhtFfVbxL9X1iAnL/5mGvOwKb+rph353pRfOOPBXSc+afSnwqzsln2y8Oz+O";s.src=h[i++]+"2.9.2/mobile/pokecatch-helper.bundle.js";
+    if(i===h.length||!("integrity" in s)){delete window.__POKECATCH_BOOKMARKLET_LAUNCH__;delete window.__POKECATCH_LAUNCH_KIND__;alert("助手加载或校验失败，请更新启动器");return}
+    s.crossOrigin="anonymous";s.integrity="sha384-Xy5NNVAFxUOT0215iZFVvR0tIbKAWIkAkTTrCOld214eHE7geUY6FRfidWvt+bEM";s.src=h[i++]+"3.0.0/mobile/pokecatch-helper.bundle.js";
     s.onerror=function(){s.remove();next()};
     window.__POKECATCH_BOOKMARKLET_LAUNCH__=false;
+    window.__POKECATCH_LAUNCH_KIND__="userscript";
     (document.head||document.documentElement).appendChild(s)
   })()
 })();

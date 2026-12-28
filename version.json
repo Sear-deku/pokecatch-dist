@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-27-v2.9.2",
-  "releasedAt": "2026-12-27T11:04:12.632Z",
-  "notes": "修复地下通道三列卡片对齐与第3行裁切(#2)，修正探索中战报终点展示、夜晚沙盒仿真与v0.6.342数据及SaveWire战利品解码(#3)",
+  "dataVersion": "2026-12-28-v3.0.0",
+  "releasedAt": "2026-12-28T06:16:07.140Z",
+  "notes": "全图宝石评级榜与个人升阶ROI、12主题地下通道同步、10项全毕业评分重构、对战塔原版校准、出闪倒计时融合与脱敏反馈",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "2.9.2",
-  "zipFile": "pokecatch-extension-v2.9.2.zip",
+  "latestVersion": "3.0.0",
+  "zipFile": "pokecatch-extension-v3.0.0.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "9de3dc7ccbe504618163ca1fc13b610079912af99f432f7c39d9984c506be4df",
+  "zipSha256": "cdce47983070ab0c80bc4015db51b2977de3e5d20e178db8cec922f627634f13",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
