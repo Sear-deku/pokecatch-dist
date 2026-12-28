@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-28-v3.1.1",
-  "releasedAt": "2026-12-28T08:01:35.243Z",
-  "notes": "实时总览一屏化与超级石等高滚动对齐、移除活动关卡静态角标6、修复侧栏子菜单独立展开及非周二传说Mega轮换排期",
+  "dataVersion": "2026-12-28-v3.2.0",
+  "releasedAt": "2026-12-28T11:59:36.986Z",
+  "notes": "新增中英双语自动识别与一键切换、官方英文词库、修复Android Edge跳转兼容、统一世界首领与升阶推荐命名及侧栏精简",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.1.1",
-  "zipFile": "pokecatch-extension-v3.1.1.zip",
+  "latestVersion": "3.2.0",
+  "zipFile": "pokecatch-extension-v3.2.0.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "5e94b7d3affe3b047d700ddbb4df56cad768c009a390a189f5b93b647d663e38",
+  "zipSha256": "e3d282552aa91c2421431c452cf8c522bef84f40dc18271a9673e067b7eaea9e",
   "distRepo": "Sear-deku/pokecatch-dist"
 }

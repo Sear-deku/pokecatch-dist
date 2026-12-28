@@ -1,4 +1,5 @@
 {
-  "version": "3.1.1",
-  "integrity": "sha384-693Ue+xmdXAKkmfJwAJwCmp2KfQ36NfJn9ILKqw08qAYT0gAz2F5xQTHXCDFjEtu"
+  "version": "3.2.0",
+  "integrity": "sha384-uRmddZlRuoXJvDM9AEKXVG5R/IcdbFIaeL//Zf430d57/t0L0Mt/22aSudyQTMBf",
+  "i18nEnDataSha256": "43ed43dc3a338d34c56e6f74504cf68b2224a8cc66f31f0630e2380688163359"
 }
