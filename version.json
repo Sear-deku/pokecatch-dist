@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-28-v3.1.0",
-  "releasedAt": "2026-12-28T07:39:57.139Z",
-  "notes": "推演模拟引擎11倍提速与多线程并行、图鉴连锁前置与未解锁智能引导、周二传说Mega轮换排期提示、悬浮球一键出售进化道具",
+  "dataVersion": "2026-12-28-v3.1.1",
+  "releasedAt": "2026-12-28T08:01:35.243Z",
+  "notes": "实时总览一屏化与超级石等高滚动对齐、移除活动关卡静态角标6、修复侧栏子菜单独立展开及非周二传说Mega轮换排期",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.1.0",
-  "zipFile": "pokecatch-extension-v3.1.0.zip",
+  "latestVersion": "3.1.1",
+  "zipFile": "pokecatch-extension-v3.1.1.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "35d994c1e7b0bc047d0cef3669d63008a8ecea593c4cee77b36369db9273ae04",
+  "zipSha256": "5e94b7d3affe3b047d700ddbb4df56cad768c009a390a189f5b93b647d663e38",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
