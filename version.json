@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-29-v3.2.5",
-  "releasedAt": "2026-12-29T09:12:33.744Z",
-  "notes": "前台战斗占用标注与一键填入二次确认、玩法互斥提醒、解除糖果工厂对 Boss 编队误锁，并修复周二传说 Mega 轮换状态",
+  "dataVersion": "2026-12-29-v3.2.6",
+  "releasedAt": "2026-12-29T12:41:07.130Z",
+  "notes": "全图鉴升阶推荐 4× 克制按传说物种去重并标明具体克制目标与属性，移除列表模糊标签，平衡盖诺赛克特卡带评分权重",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.2.5",
-  "zipFile": "pokecatch-extension-v3.2.5.zip",
+  "latestVersion": "3.2.6",
+  "zipFile": "pokecatch-extension-v3.2.6.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "ab2c9a3c18e06b59ca841aa9c98409a2d8dac94299b67bfee4ccc27cc18d6401",
+  "zipSha256": "85f26ec4f52d38654bd738041fec29bc088a34dd85f272b9a338d80cc303dcc0",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
