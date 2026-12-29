@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-29-v3.2.4",
-  "releasedAt": "2026-12-29T04:12:22.386Z",
-  "notes": "修复手机书签被游戏站安全策略拦截的问题，上线独立移动端网页版与跨页实时同步书签启动器",
+  "dataVersion": "2026-12-29-v3.2.5",
+  "releasedAt": "2026-12-29T09:12:33.744Z",
+  "notes": "前台战斗占用标注与一键填入二次确认、玩法互斥提醒、解除糖果工厂对 Boss 编队误锁，并修复周二传说 Mega 轮换状态",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.2.4",
-  "zipFile": "pokecatch-extension-v3.2.4.zip",
+  "latestVersion": "3.2.5",
+  "zipFile": "pokecatch-extension-v3.2.5.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "6c5f464cd95c024f7d458f9d1c781778af8f688a05d31981adddd5b6096e8f87",
+  "zipSha256": "ab2c9a3c18e06b59ca841aa9c98409a2d8dac94299b67bfee4ccc27cc18d6401",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
