@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-29-v3.2.3",
-  "releasedAt": "2026-12-29T03:15:10.556Z",
-  "notes": "零登录直连反馈网关、能量方块双刀智能免洗与推荐讨厌文案、Boss 6人实战贡献占比、周二传说Mega借1只好友、移除zh_TW语言包",
+  "dataVersion": "2026-12-29-v3.2.4",
+  "releasedAt": "2026-12-29T04:12:22.386Z",
+  "notes": "修复手机书签被游戏站安全策略拦截的问题，上线独立移动端网页版与跨页实时同步书签启动器",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.2.3",
-  "zipFile": "pokecatch-extension-v3.2.3.zip",
+  "latestVersion": "3.2.4",
+  "zipFile": "pokecatch-extension-v3.2.4.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "aa75eb98aa9bf150df792db581f4e6afcfe510451fd66bc9ba547ad9221f528b",
+  "zipSha256": "6c5f464cd95c024f7d458f9d1c781778af8f688a05d31981adddd5b6096e8f87",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
