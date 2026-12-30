@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-29-v3.2.6",
-  "releasedAt": "2026-12-29T12:41:07.130Z",
-  "notes": "全图鉴升阶推荐 4× 克制按传说物种去重并标明具体克制目标与属性，移除列表模糊标签，平衡盖诺赛克特卡带评分权重",
+  "dataVersion": "2026-12-30-v3.3.0",
+  "releasedAt": "2026-12-30T04:14:04.610Z",
+  "notes": "实时总览一屏精简与双子菜单默认展开、新增经验与神奇糖果全局最优计算器、能量方块彩虹精准洗口味预报、训练家档案与本地战报分享卡，以及全引擎无损提速",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.2.6",
-  "zipFile": "pokecatch-extension-v3.2.6.zip",
+  "latestVersion": "3.3.0",
+  "zipFile": "pokecatch-extension-v3.3.0.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "85f26ec4f52d38654bd738041fec29bc088a34dd85f272b9a338d80cc303dcc0",
+  "zipSha256": "ce2373def92c3371e3cce75c4af712f47d0fd553d0b5b15f48567bef8dfe40eb",
   "distRepo": "Sear-deku/pokecatch-dist"
 }

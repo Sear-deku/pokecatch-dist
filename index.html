@@ -1,23 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-lang="zh">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Poke'Catch Companion &amp; Simulator — Poke'Catch 实时攻略与模拟助手</title>
-  <meta name="description" content="100% local bilingual (English &amp; 中文) companion and team simulator for Poke'Catch Online (pokecatch-online.app): Pokédex, Mega Stones, Weather Raids, Underground &amp; Boss planner.">
+  <title>Poke'Catch Companion &amp; Simulator — PokeCatch / Poké'Catch Online 实时攻略与模拟助手</title>
+  <meta name="description" content="100% local bilingual (English &amp; 中文) companion and team simulator for Poké'Catch / Poke'Catch Online (PokeCatch / pokecatch-online.app): Pokédex, Mega Stones, Weather Raids, Underground &amp; Boss planner.">
+  <link rel="canonical" href="https://sear-deku.github.io/pokecatch-dist/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Poke'Catch Companion &amp; Simulator — PokeCatch Online Helper">
+  <meta property="og:title" content="Poke'Catch Companion &amp; Simulator — PokeCatch / Poké'Catch Online Helper">
   <meta property="og:description" content="Live Pokédex, Mega Stones, Weather Raids, 12-Theme Underground &amp; Boss team planner for pokecatch-online.app. 100% local, zero tracking.">
   <meta property="og:url" content="https://sear-deku.github.io/pokecatch-dist/">
+  <meta property="og:image" content="https://sear-deku.github.io/pokecatch-dist/assets/screenshot-4-overview-en-light.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Poke'Catch Companion &amp; Simulator — PokeCatch Online Helper">
+  <meta name="twitter:description" content="100% local Pokédex, Mega Stones, Weather Raids, Underground &amp; Boss simulator for pokecatch-online.app.">
+  <meta name="twitter:image" content="https://sear-deku.github.io/pokecatch-dist/assets/screenshot-4-overview-en-light.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Poke'Catch Companion — PokeCatch Online Helper & Simulator","alternateName":["Poke'Catch 实时攻略与模拟助手","Poké'Catch Companion","PokeCatch Helper"],"applicationCategory":"GameApplication","operatingSystem":"Chrome, Microsoft Edge, iOS Safari, Android","softwareVersion":"3.3.0","url":"https://sear-deku.github.io/pokecatch-dist/","downloadUrl":"https://chromewebstore.google.com/detail/palpjogoneklmfdjncddkpliihohkkpj","installUrl":"https://chromewebstore.google.com/detail/palpjogoneklmfdjncddkpliihohkkpj","image":"https://sear-deku.github.io/pokecatch-dist/assets/screenshot-4-overview-en-light.jpg","inLanguage":["en","zh-CN","fr","es","pt-BR","ja"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"100% local bilingual companion dashboard and battle team simulator for Poké'Catch / Poke'Catch Online (PokeCatch / pokecatch-online.app). Tracks Normal & Shiny Pokédex, Mega Stones, 24h Weather Raids, Underground 12-theme runs, and Boss simulators without uploading save data."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does Poke'Catch Companion read my Poké'Catch Online save? Is it safe?","acceptedAnswer":{"@type":"Answer","text":"All save reading and battle simulations run 100% locally inside your browser from your open pokecatch-online.app tab. It never modifies game values and never uploads your save, trainer ID, friend list, or battle history."}},{"@type":"Question","name":"Does the extension auto-battle or spend my daily attempts?","acceptedAnswer":{"@type":"Answer","text":"No. One-click team fill only populates recommended team slots and never triggers battle start or Underground dispatch automatically, preventing accidental loss of daily attempts."}},{"@type":"Question","name":"Which browsers and devices are supported?","acceptedAnswer":{"@type":"Answer","text":"Desktop players can install the official extension from the Chrome Web Store or Microsoft Edge Add-ons. Mobile players on iOS Safari and Android can use the companion Mobile Web dashboard and bookmarklet."}}]}]}</script>
   <style>:root{--bg:#f6f7f9;--card:#ffffff;--text:#111827;--muted:#4b5563;--border:#e5e7eb;--accent:#1d4ed8;--accent-hover:#1e40af;--code-bg:#f3f4f6;--badge-bg:#eef2ff;--badge-fg:#1e3a8a}
 @media (prefers-color-scheme:dark){:root{--bg:#0f172a;--card:#1e293b;--text:#f3f4f6;--muted:#cbd5e1;--border:#334155;--accent:#60a5fa;--accent-hover:#93c5fd;--code-bg:#0b1220;--badge-bg:#172554;--badge-fg:#bfdbfe}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
-main{max-width:820px;margin:0 auto;padding:32px 20px 56px}
-.header{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+main{max-width:920px;margin:0 auto;padding:32px 20px 56px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.header-brand{display:flex;align-items:center;gap:14px;min-width:0}
 .logo{width:44px;height:44px;flex:0 0 44px;display:block}
-h1{margin:0;font-size:24px;line-height:1.25}
+h1{margin:0;font-size:23px;line-height:1.25}
 .subtitle{margin:4px 0 0;color:var(--muted);font-size:14px}
+.lang-switch{display:inline-flex;gap:4px;padding:3px;border:1px solid var(--border);border-radius:8px;background:var(--card)}
+.lang-btn{appearance:none;border:0;background:transparent;color:var(--muted);font:600 13px/1 inherit;padding:6px 11px;border-radius:6px;cursor:pointer}
+.lang-btn[aria-pressed="true"]{background:#1d4ed8;color:#ffffff}
 .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px 24px;margin:16px 0}
 h2{margin:0 0 12px;font-size:18px;line-height:1.35}
 p{margin:0 0 12px}
@@ -36,59 +47,166 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;fon
 pre{margin:8px 0 14px;padding:12px 14px;border-radius:8px;background:var(--code-bg);border:1px solid var(--border);overflow-x:auto}
 pre code{background:none;padding:0}
 .muted{color:var(--muted);font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:12px}
+.shot{margin:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--code-bg)}
+.shot a{display:block}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:var(--code-bg)}
+.shot figcaption{padding:9px 12px;font-size:13px;color:var(--muted);line-height:1.45;border-top:1px solid var(--border);background:var(--card)}
+.faq-item{border-top:1px solid var(--border);padding:11px 0}
+.faq-item:first-of-type{border-top:0;padding-top:2px}
+.faq-item summary{cursor:pointer;font-weight:600;font-size:14.5px;color:var(--text)}
+.faq-item p{margin:8px 0 0;color:var(--muted);font-size:14px}
+html[data-lang="en"] .only-zh{display:none}
+html[data-lang="zh"] .only-en{display:none}
 footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--muted)}</style>
 </head>
 <body>
   <main>
     <header class="header">
-      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="14" fill="#DC2F37"/><path d="M12 30a20 20 0 0 1 40 0H40a8 8 0 0 0-16 0H12z" fill="#FFFFFF"/><path d="M12 34h12a8 8 0 0 0 16 0h12a20 20 0 0 1-40 0z" fill="#FFFFFF" fill-opacity="0.5"/><circle cx="32" cy="32" r="5" fill="#FFFFFF"/></svg>
-      <div>
-        <h1>Poke'Catch 实时攻略与模拟助手 <span class="pill">v3.2.6</span></h1>
-        <p class="subtitle">宝组急冻鸟的献礼 · 本地运行、绝不自动上传存档的 pokecatch-online.app 攻略仪表盘</p>
+      <div class="header-brand">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="14" fill="#DC2F37"/><path d="M12 30a20 20 0 0 1 40 0H40a8 8 0 0 0-16 0H12z" fill="#FFFFFF"/><path d="M12 34h12a8 8 0 0 0 16 0h12a20 20 0 0 1-40 0z" fill="#FFFFFF" fill-opacity="0.5"/><circle cx="32" cy="32" r="5" fill="#FFFFFF"/></svg>
+        <div>
+          <h1><span class="only-zh">Poke'Catch / PokeCatch 实时攻略与模拟助手</span><span class="only-en">Poke'Catch Companion — PokeCatch Online Simulator</span> <span class="pill">v3.3.0</span></h1>
+          <p class="subtitle only-zh">宝组急冻鸟的献礼 · 本地运行、绝不自动上传存档的 pokecatch-online.app 攻略仪表盘</p>
+          <p class="subtitle only-en">100% local bilingual companion &amp; team simulator for Poké'Catch / Poke'Catch Online (pokecatch-online.app)</p>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn" type="button" data-set-lang="zh" aria-pressed="true">中文</button>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">English</button>
       </div>
     </header>
 
-    <section class="card">
-      <h2>核心功能 / Overview</h2>
+    <section class="card only-zh">
+      <h2>核心功能</h2>
       <ul>
-        <li><strong>实时存档读取与总览</strong>：在本地同步当前游戏进度、天气/昼夜状态、图鉴与超级石收集进度及全毕业评分。</li>
-        <li><strong>原版数值战斗模拟</strong>：地下通道自动统筹编队与历史战报记录，覆盖方块 Boss、糖果工厂、世界首领、天气超级团战、精英联盟与周二传说 Mega。</li>
-        <li><strong>养成规划辅助</strong>：宝石升阶、超级石循环监控与能量方块口味喂养推演，帮助高效规划资源。</li>
-        <li><strong>纯本地零干扰</strong>：所有计算均在浏览器本地完成，绝不上传存档、不改游戏数值、不自动触发战斗。</li>
+        <li><strong>实时存档读取与全毕业评级</strong>：纯本地同步游戏进度、天气/昼夜状态、常规与异色双图鉴、超级石进度及 10 项满分 100 分全毕业评分。</li>
+        <li><strong>原版数值战斗模拟</strong>：地下通道 12 主题自动冲层编队与战报记录，完整覆盖传说精英、方块 Boss、糖果工厂、世界首领、每日异色团体战与天气超级团战。</li>
+        <li><strong>全图鉴升阶与能量方块养成</strong>：6 玩法真实模拟评级、个人养成 ROI 与双刀智能能量方块喂养指引。</li>
+        <li><strong>纯本地零干扰</strong>：所有计算均在浏览器本地完成，绝不上传存档、不改游戏数值、不自动触发战斗或消耗每日次数。</li>
       </ul>
       <div class="actions">
-        <a class="btn primary" href="https://chromewebstore.google.com/detail/palpjogoneklmfdjncddkpliihohkkpj" target="_blank" rel="noopener noreferrer">Chrome Web Store 安装</a>
-        <a class="btn primary" href="https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip" target="_blank" rel="noopener noreferrer">Microsoft Edge 扩展商店</a>
-        <a class="btn" href="./mobile/">移动端网页版 / Mobile Web</a>
-        <a class="btn" href="https://github.com/Sear-deku/pokecatch-dist/releases/latest/download/pokecatch-extension-latest.zip">下载最新安装包 (v3.2.6)</a>
-        <a class="btn" href="./privacy.html">隐私政策 / Privacy Policy</a>
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/palpjogoneklmfdjncddkpliihohkkpj" target="_blank" rel="noopener noreferrer">Chrome 应用商店安装</a>
+        <a class="btn primary" href="https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip" target="_blank" rel="noopener noreferrer">Microsoft Edge 商店安装</a>
+        <a class="btn" href="./mobile/">移动端网页版</a>
+        <a class="btn" href="https://github.com/Sear-deku/pokecatch-dist/releases/latest/download/pokecatch-extension-latest.zip">下载离线包 (v3.3.0)</a>
+        <a class="btn" href="./privacy.html">隐私政策</a>
+      </div>
+    </section>
+
+    <section class="card only-en">
+      <h2>Overview &amp; Key Features</h2>
+      <p><strong>Poke'Catch Companion — PokeCatch Online Helper &amp; Simulator</strong> is a 100% client-side bilingual (English &amp; 中文) browser extension and mobile dashboard for <a href="https://pokecatch-online.app" target="_blank" rel="noopener noreferrer">pokecatch-online.app</a> (Poké'Catch / Poke'Catch Online).</p>
+      <ul>
+        <li><strong>Live Overview &amp; Graduation Rating</strong>: Track Personal Bests, a 100-point Graduation Grade (S+–D), 24h Weather Mega Raid windows, and World Trade market moods in one screen.</li>
+        <li><strong>Exact Battle Simulators</strong>: 12-theme Underground auto-planner (with friend loans &amp; run history), Legend Elite I–V / Shiny capture, Pokéblock Boss, Candy Factory, Daily Shiny Raid, and World Boss.</li>
+        <li><strong>Pokédex, Mega Stones &amp; Growth</strong>: Combined Normal/Shiny gaps, chained unlock steps, dual-color Mega Stone progress, Tuesday Legend Mega rotation, and 6-mode Full-Dex Rank-Up ratings.</li>
+        <li><strong>100% Local &amp; Safe</strong>: Never modifies game values, never uploads saves or friend lists, and never auto-starts battles or spends daily attempts.</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/palpjogoneklmfdjncddkpliihohkkpj" target="_blank" rel="noopener noreferrer">Install on Chrome Web Store</a>
+        <a class="btn primary" href="https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip" target="_blank" rel="noopener noreferrer">Install on Microsoft Edge</a>
+        <a class="btn" href="./mobile/">Mobile Web Companion</a>
+        <a class="btn" href="https://github.com/Sear-deku/pokecatch-dist/releases/latest/download/pokecatch-extension-latest.zip">Download ZIP (v3.3.0)</a>
+        <a class="btn" href="./privacy.html">Privacy Policy</a>
       </div>
     </section>
 
     <section class="card">
-      <h2>桌面端一键拉取与无损更新</h2>
-      <p class="muted">最新说明（v3.2.6）：全图鉴升阶推荐 4× 克制按传说物种去重并标明具体克制目标与属性，移除列表模糊标签，平衡盖诺赛克特卡带评分权重</p>
+      <h2><span class="only-zh">实机截图预览</span><span class="only-en">Live Screenshots</span></h2>
+      <div class="gallery">
+        <figure class="shot">
+          <a href="./assets/screenshot-1-overview-light.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/screenshot-1-overview-light.jpg" alt="Poke&#39;Catch Companion Live Overview &amp; Graduation Score (Light)" loading="lazy" width="1280" height="800">
+          </a>
+          <figcaption><span class="only-zh">实时总览 · 全毕业评级与 24h 天气团战预告</span><span class="only-en">Live Overview · Graduation Score &amp; 24h Weather Raids</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="./assets/screenshot-4-overview-en-light.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/screenshot-4-overview-en-light.jpg" alt="Poke&#39;Catch Companion English Mode Live Overview" loading="lazy" width="1280" height="800">
+          </a>
+          <figcaption><span class="only-zh">英文界面 · 自动匹配语言与 900+ 官方词库</span><span class="only-en">English Mode · Auto-detected with 900+ Official Names</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="./assets/screenshot-2-underground-light.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/screenshot-2-underground-light.jpg" alt="Poke&#39;Catch Underground 12-Theme Auto Team Planner" loading="lazy" width="1280" height="800">
+          </a>
+          <figcaption><span class="only-zh">地下通道 · 自动冲层编队、好友借出与一键填入</span><span class="only-en">Underground · Max-Floor Planner, Friend Loans &amp; 1-Click Fill</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="./assets/screenshot-3-megastones-dark.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/screenshot-3-megastones-dark.jpg" alt="Poke&#39;Catch Dark Theme Mega Stones Dual Progress Tracker" loading="lazy" width="1280" height="800">
+          </a>
+          <figcaption><span class="only-zh">暗色主题 · 超级石普通/异色双进度条与直达章节</span><span class="only-en">Dark Theme · Dual Normal/Shiny Mega Stone Progress</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="./assets/screenshot-5-tier-light.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/screenshot-5-tier-light.jpg" alt="Poke&#39;Catch Full-Dex Rank-Up Guide &amp; 6-Mode Simulator Ratings" loading="lazy" width="1280" height="800">
+          </a>
+          <figcaption><span class="only-zh">全图鉴升阶推荐 · 6 玩法真实模拟与宝石规划</span><span class="only-en">Full-Dex Rank-Up Guide · 6-Mode Simulation Ratings</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="only-zh">桌面端一键拉取与无损更新</span><span class="only-en">Direct Local Install &amp; Update (No Store Wait)</span></h2>
+      <p class="muted only-zh">最新说明（v3.3.0）：实时总览一屏精简与双子菜单默认展开、新增经验与神奇糖果全局最优计算器、能量方块彩虹精准洗口味预报、训练家档案与本地战报分享卡，以及全引擎无损提速</p>
+      <p class="muted only-en">Latest release: v3.3.0 · Verified SHA-256 package synced automatically from official releases.</p>
       <p><strong>macOS / Linux</strong></p>
       <pre><code>curl -fsSL https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.sh | bash</code></pre>
       <p><strong>Windows (PowerShell)</strong></p>
       <pre><code>irm https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.ps1 | iex</code></pre>
-      <p class="muted">安装包 SHA-256：<code>85f26ec4f52d38654bd738041fec29bc088a34dd85f272b9a338d80cc303dcc0</code> · <a href="https://github.com/Sear-deku/pokecatch-dist/releases/latest" target="_blank" rel="noopener noreferrer">查看全部历史版本</a></p>
+      <p class="muted">SHA-256: <code>ce2373def92c3371e3cce75c4af712f47d0fd553d0b5b15f48567bef8dfe40eb</code> · <a href="https://github.com/Sear-deku/pokecatch-dist/releases/latest" target="_blank" rel="noopener noreferrer"><span class="only-zh">查看全部历史版本</span><span class="only-en">View all releases</span></a></p>
     </section>
 
     <section class="card">
-      <h2>About (English)</h2>
-      <p><strong>Poke'Catch Companion — PokeCatch Online Helper &amp; Simulator</strong> is a 100% client-side bilingual (English &amp; 中文) browser extension and mobile helper for <a href="https://pokecatch-online.app" target="_blank" rel="noopener noreferrer">pokecatch-online.app</a>. It reads your active game tab locally to provide Normal &amp; Shiny Pokédex tracking, chained unlock guides, Mega Stone progress, 24h Weather Raid schedules, Pokéblock planning, and exact battle team simulations without ever uploading save data or modifying game values.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://chromewebstore.google.com/detail/palpjogoneklmfdjncddkpliihohkkpj" target="_blank" rel="noopener noreferrer">Install on Chrome Web Store</a>
-        <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip" target="_blank" rel="noopener noreferrer">Install on Microsoft Edge</a>
-      </div>
+      <h2><span class="only-zh">常见问题（FAQ）</span><span class="only-en">Frequently Asked Questions</span></h2>
+      <details class="faq-item" open>
+        <summary><span class="only-zh">扩展如何读取我的存档？会上传账号或修改游戏吗？</span><span class="only-en">How does Poke'Catch Companion read my save? Is it safe?</span></summary>
+        <p class="only-zh">助手仅在本地浏览器直接读取你已打开的 <code>pokecatch-online.app</code> 页面数据，所有模拟与分析均在本地完成，绝不改游戏数值、不自动上传存档、好友名单或战报。</p>
+        <p class="only-en">The extension reads your open <code>pokecatch-online.app</code> tab locally in your browser. All analytics and simulations run 100% locally—game data is never altered and saves, friend lists, and run logs are never uploaded.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span class="only-zh">「一键填入」会自动开打或消耗每日次数吗？</span><span class="only-en">Does one-click team fill auto-battle or spend daily attempts?</span></summary>
+        <p class="only-zh">不会。所有自动填入功能仅负责填入推荐编队，绝不自动点击「出发 / 开始战斗 / 攻击」，把开战确认权完全留给玩家。</p>
+        <p class="only-en">No. Team fill only populates your recommended slots and never clicks start, dispatch, or attack automatically—your daily attempts stay strictly under your control.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span class="only-zh">手机（iOS Safari / 安卓）也能用吗？</span><span class="only-en">Can I use it on mobile (iOS Safari / Android)?</span></summary>
+        <p class="only-zh">可以。点击上方「移动端网页版」或查看公开发布仓中的手机书签启动器 / 油猴脚本，即可在手机浏览器同步使用与桌面端同源的全部模拟与攻略功能。</p>
+        <p class="only-en">Yes! Open the Mobile Web Companion above or install the bookmarklet / userscript from the public releases repository to use the same simulator engine on iOS Safari and Android.</p>
+      </details>
     </section>
 
     <footer>
       <a href="./privacy.html">隐私政策 / Privacy Policy</a>
-      <a href="https://github.com/Sear-deku/pokecatch-dist" target="_blank" rel="noopener noreferrer">公开发布仓库 (Sear-deku/pokecatch-dist)</a>
+      <a href="https://github.com/Sear-deku/pokecatch-dist" target="_blank" rel="noopener noreferrer">GitHub (Sear-deku/pokecatch-dist)</a>
       <a href="https://github.com/Sear-deku/pokecatch-dist/releases/latest" target="_blank" rel="noopener noreferrer">Releases</a>
+      <a href="https://chromewebstore.google.com/detail/palpjogoneklmfdjncddkpliihohkkpj" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+      <a href="https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip" target="_blank" rel="noopener noreferrer">Edge Add-ons</a>
     </footer>
   </main>
+  <script>
+    (function(){
+      var root=document.documentElement;
+      var btns=document.querySelectorAll("[data-set-lang]");
+      function apply(lang){
+        var next=lang==="en"?"en":"zh";
+        root.dataset.lang=next;
+        root.lang=next==="en"?"en":"zh-CN";
+        btns.forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.setLang===next));});
+      }
+      var saved="";
+      try{saved=localStorage.getItem("pc_dist_lang")||"";}catch(e){}
+      if(saved==="en"||saved==="zh") apply(saved);
+      else apply((navigator.language||"").toLowerCase().startsWith("zh")?"zh":"en");
+      btns.forEach(function(b){
+        b.addEventListener("click",function(){
+          apply(b.dataset.setLang);
+          try{localStorage.setItem("pc_dist_lang",b.dataset.setLang);}catch(e){}
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

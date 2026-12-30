@@ -1,8 +1,8 @@
-# Poke'Catch Companion & Simulator — Poke'Catch 实时攻略与模拟助手 (v3.2.6)
+# Poke'Catch Companion & Simulator — Poke'Catch 实时攻略与模拟助手 (v3.3.0)
 
-> **宝组急冻鸟的献礼**｜专为 [pokecatch-online.app](https://pokecatch-online.app) 打造的纯本地中英双语攻略与配队助手（100% local bilingual helper for **Poke'Catch Online / PokeCatch**）。不改游戏数值、不上传任何存档。详见 [主页](https://sear-deku.github.io/pokecatch-dist/) · [隐私政策](https://sear-deku.github.io/pokecatch-dist/privacy.html)。
+> **宝组急冻鸟的献礼**｜专为 [pokecatch-online.app](https://pokecatch-online.app) 打造的纯本地中英双语攻略与配队助手（100% local bilingual helper for **Poké'Catch / Poke'Catch Online / PokeCatch**）。不改游戏数值、不上传任何存档。详见 [主页](https://sear-deku.github.io/pokecatch-dist/) · [隐私政策](https://sear-deku.github.io/pokecatch-dist/privacy.html)。
 >
-> 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v3.2.6**（全图鉴升阶推荐 4× 克制按传说物种去重并标明具体克制目标与属性，移除列表模糊标签，平衡盖诺赛克特卡带评分权重）。
+> 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v3.3.0**（实时总览一屏精简与双子菜单默认展开、新增经验与神奇糖果全局最优计算器、能量方块彩虹精准洗口味预报、训练家档案与本地战报分享卡，以及全引擎无损提速）。
 
 ---
 
@@ -30,7 +30,7 @@ irm https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.ps1 | iex
 
 ### 方式 C：手动下载压缩包
 - 直接下载最新 ZIP：[pokecatch-extension-latest.zip](https://github.com/Sear-deku/pokecatch-dist/releases/latest/download/pokecatch-extension-latest.zip)（全部版本见 [Releases](https://github.com/Sear-deku/pokecatch-dist/releases/latest)）
-- 当前版本 `v3.2.6` SHA-256：`85f26ec4f52d38654bd738041fec29bc088a34dd85f272b9a338d80cc303dcc0`
+- 当前版本 `v3.3.0` SHA-256：`ce2373def92c3371e3cce75c4af712f47d0fd553d0b5b15f48567bef8dfe40eb`
 
 ---
 
@@ -44,5 +44,5 @@ javascript:(function(){if(location.origin!=="https://pokecatch-online.app")retur
 ```
 
 ### 2. 油猴脚本（刷新页面自动常驻顶栏精灵球按钮）
-- 脚本直链：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v3.2.6/mobile/pokecatch-helper.user.js`
+- 脚本直链：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v3.3.0/mobile/pokecatch-helper.user.js`
 - 详细说明见 [mobile/README.md](mobile/README.md)
