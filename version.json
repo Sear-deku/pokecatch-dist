@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-30-v3.3.2",
-  "releasedAt": "2026-12-30T11:43:08.232Z",
-  "notes": "传说与活动 Boss 升级为单一全自动择优：优先确保最高通关率，存在 100% 稳过方案时自动挑选回合数最短的速刷阵容，移除冗余策略切换",
+  "dataVersion": "2026-12-30-v3.3.3",
+  "releasedAt": "2026-12-30T15:46:19.647Z",
+  "notes": "经验计算器重构为单宝可梦弹窗小组件；战斗引擎同步线上 v0.6.354 规则（周二传说 Mega 场地减伤、异色捕获 +15% 属性与精英 V 抗性、Boss 招牌技威力、夜晚/月相倍率、动态怒气、未命中保底与团战血量）；全图鉴满配自动配满主攻口味并新增首领防御/场地修正与禁招提速建议",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.3.2",
-  "zipFile": "pokecatch-extension-v3.3.2.zip",
+  "latestVersion": "3.3.3",
+  "zipFile": "pokecatch-extension-v3.3.3.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "a874cb983874fbdb5e9f0c3ab45380a9cea45da711dd6b672bc5c236cb79c989",
+  "zipSha256": "a6e6dc04a26ff529dadca5ba3d587d5beb9432e021286a184fe32e7cabdcb58c",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
