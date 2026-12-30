@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-30-v3.3.1",
-  "releasedAt": "2026-12-30T10:49:23.446Z",
-  "notes": "优化地下通道历史战报按 P10–P90 区间着色并展示预测区间，事后补算采样提升至 256 次",
+  "dataVersion": "2026-12-30-v3.3.2",
+  "releasedAt": "2026-12-30T11:43:08.232Z",
+  "notes": "传说与活动 Boss 升级为单一全自动择优：优先确保最高通关率，存在 100% 稳过方案时自动挑选回合数最短的速刷阵容，移除冗余策略切换",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.3.1",
-  "zipFile": "pokecatch-extension-v3.3.1.zip",
+  "latestVersion": "3.3.2",
+  "zipFile": "pokecatch-extension-v3.3.2.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "9f0c4a57336016773b0756ac331b88222179b8eba39fc6f5633bf51e4101a9e3",
+  "zipSha256": "a874cb983874fbdb5e9f0c3ab45380a9cea45da711dd6b672bc5c236cb79c989",
   "distRepo": "Sear-deku/pokecatch-dist"
 }

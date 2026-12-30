@@ -1,8 +1,8 @@
-# Poke'Catch Companion & Simulator — Poke'Catch 实时攻略与模拟助手 (v3.3.1)
+# Poke'Catch Companion & Simulator — Poke'Catch 实时攻略与模拟助手 (v3.3.2)
 
 > **宝组急冻鸟的献礼**｜专为 [pokecatch-online.app](https://pokecatch-online.app) 打造的纯本地中英双语攻略与配队助手（100% local bilingual helper for **Poké'Catch / Poke'Catch Online / PokeCatch**）。不改游戏数值、不上传任何存档。详见 [主页](https://sear-deku.github.io/pokecatch-dist/) · [隐私政策](https://sear-deku.github.io/pokecatch-dist/privacy.html)。
 >
-> 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v3.3.1**（优化地下通道历史战报按 P10–P90 区间着色并展示预测区间，事后补算采样提升至 256 次）。
+> 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v3.3.2**（传说与活动 Boss 升级为单一全自动择优：优先确保最高通关率，存在 100% 稳过方案时自动挑选回合数最短的速刷阵容，移除冗余策略切换）。
 
 ---
 
@@ -30,7 +30,7 @@ irm https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.ps1 | iex
 
 ### 方式 C：手动下载压缩包
 - 直接下载最新 ZIP：[pokecatch-extension-latest.zip](https://github.com/Sear-deku/pokecatch-dist/releases/latest/download/pokecatch-extension-latest.zip)（全部版本见 [Releases](https://github.com/Sear-deku/pokecatch-dist/releases/latest)）
-- 当前版本 `v3.3.1` SHA-256：`9f0c4a57336016773b0756ac331b88222179b8eba39fc6f5633bf51e4101a9e3`
+- 当前版本 `v3.3.2` SHA-256：`a874cb983874fbdb5e9f0c3ab45380a9cea45da711dd6b672bc5c236cb79c989`
 
 ---
 
@@ -44,5 +44,5 @@ javascript:(function(){if(location.origin!=="https://pokecatch-online.app")retur
 ```
 
 ### 2. 油猴脚本（刷新页面自动常驻顶栏精灵球按钮）
-- 脚本直链：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v3.3.1/mobile/pokecatch-helper.user.js`
+- 脚本直链：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v3.3.2/mobile/pokecatch-helper.user.js`
 - 详细说明见 [mobile/README.md](mobile/README.md)
