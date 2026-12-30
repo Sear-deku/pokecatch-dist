@@ -1,12 +1,12 @@
 {
   "version": "1.1.2",
-  "dataVersion": "2026-12-30-v3.3.0",
-  "releasedAt": "2026-12-30T04:14:04.610Z",
-  "notes": "实时总览一屏精简与双子菜单默认展开、新增经验与神奇糖果全局最优计算器、能量方块彩虹精准洗口味预报、训练家档案与本地战报分享卡，以及全引擎无损提速",
+  "dataVersion": "2026-12-30-v3.3.1",
+  "releasedAt": "2026-12-30T10:49:23.446Z",
+  "notes": "优化地下通道历史战报按 P10–P90 区间着色并展示预测区间，事后补算采样提升至 256 次",
   "releaseUrl": "https://microsoftedge.microsoft.com/addons/detail/mbccaaikodijjaacnnljbgdmpfbahpip",
-  "latestVersion": "3.3.0",
-  "zipFile": "pokecatch-extension-v3.3.0.zip",
+  "latestVersion": "3.3.1",
+  "zipFile": "pokecatch-extension-v3.3.1.zip",
   "zipPath": "dist/pokecatch-extension.zip",
-  "zipSha256": "ce2373def92c3371e3cce75c4af712f47d0fd553d0b5b15f48567bef8dfe40eb",
+  "zipSha256": "9f0c4a57336016773b0756ac331b88222179b8eba39fc6f5633bf51e4101a9e3",
   "distRepo": "Sear-deku/pokecatch-dist"
 }
