@@ -1,4 +1,4 @@
-# Poke'Catch 实时攻略助手 · 手机端零安装使用指南 (v3.3.3)
+# Poke'Catch 实时攻略助手 · 手机端零安装使用指南 (v3.4.0)
 
 同一套功能，**iPhone / 安卓 / 电脑全平台通吃**。书签启动器会直接打开独立的移动端助手页面（`https://sear-deku.github.io/pokecatch-dist/mobile/`），在你的浏览器本地通过跨页安全通道读取当前游戏页存档——**零外链脚本注入、零占用游戏存储配额、永久免改书签**（后续发版自动同步到最新版）。
 
@@ -23,7 +23,7 @@ javascript:(function(){if(location.origin!=="https://pokecatch-online.app")retur
 
 ## 方式二：油猴脚本版（部分支持跳过页面限制的安卓浏览器）
 
-- **脚本直链**：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v3.3.3/mobile/pokecatch-helper.user.js`
+- **脚本直链**：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v3.4.0/mobile/pokecatch-helper.user.js`
 - 提示：因游戏站已启用严格内容安全策略（CSP），iPhone Safari 请优先使用上方的 **方式一（书签启动器）**。
 
 ---

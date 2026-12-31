@@ -1,8 +1,8 @@
-# Poke'Catch Companion & Simulator — Poke'Catch 实时攻略与模拟助手 (v3.3.3)
+# Poke'Catch Companion & Simulator — Poke'Catch 实时攻略与模拟助手 (v3.4.0)
 
 > **宝组急冻鸟的献礼**｜专为 [pokecatch-online.app](https://pokecatch-online.app) 打造的纯本地中英双语攻略与配队助手（100% local bilingual helper for **Poké'Catch / Poke'Catch Online / PokeCatch**）。不改游戏数值、不上传任何存档。详见 [主页](https://sear-deku.github.io/pokecatch-dist/) · [隐私政策](https://sear-deku.github.io/pokecatch-dist/privacy.html)。
 >
-> 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v3.3.3**（经验计算器重构为单宝可梦弹窗小组件；战斗引擎同步线上 v0.6.354 规则（周二传说 Mega 场地减伤、异色捕获 +15% 属性与精英 V 抗性、Boss 招牌技威力、夜晚/月相倍率、动态怒气、未命中保底与团战血量）；全图鉴满配自动配满主攻口味并新增首领防御/场地修正与禁招提速建议）。
+> 本仓库仅提供编译后的发布产物与一键安装工具；最新版本：**v3.4.0**（新增游戏内悬浮糖果指示卡（R5 满阶缺口评估、最小亏损一键最优喂养、后台经验自动同步与全链路防误喂）；同步线上 v0.6.401 全图鉴数值平衡与战斗机制（阿尔宙斯 R5 共享加成与 721 异色、世界首领二阶段三形态、周二 Mega 持有校验、培育屋异色百变怪、动态血量/异常选招）与地下通道提速）。
 
 ---
 
@@ -30,7 +30,7 @@ irm https://cdn.jsdelivr.net/gh/Sear-deku/pokecatch-dist@main/install.ps1 | iex
 
 ### 方式 C：手动下载压缩包
 - 直接下载最新 ZIP：[pokecatch-extension-latest.zip](https://github.com/Sear-deku/pokecatch-dist/releases/latest/download/pokecatch-extension-latest.zip)（全部版本见 [Releases](https://github.com/Sear-deku/pokecatch-dist/releases/latest)）
-- 当前版本 `v3.3.3` SHA-256：`a6e6dc04a26ff529dadca5ba3d587d5beb9432e021286a184fe32e7cabdcb58c`
+- 当前版本 `v3.4.0` SHA-256：`db749bd66d0a44239ba045c346b97aa9663e530a5b1358fd1d903f5ea9e4cd14`
 
 ---
 
@@ -44,5 +44,5 @@ javascript:(function(){if(location.origin!=="https://pokecatch-online.app")retur
 ```
 
 ### 2. 油猴脚本（刷新页面自动常驻顶栏精灵球按钮）
-- 脚本直链：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v3.3.3/mobile/pokecatch-helper.user.js`
+- 脚本直链：`https://raw.githubusercontent.com/Sear-deku/pokecatch-dist/v3.4.0/mobile/pokecatch-helper.user.js`
 - 详细说明见 [mobile/README.md](mobile/README.md)
